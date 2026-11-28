@@ -1,8 +1,8 @@
 class Knfg < Formula
   desc "Manage kubeconfigs as named stores and switch between them"
   homepage "https://github.com/alialjaffer/knfg"
-  url "https://github.com/alialjaffer/knfg/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "9aef0db66829fbe5f31a5b60b4827011049a5868680cbe636a69cbab4be2db3b"
+  url "https://github.com/alialjaffer/knfg/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "2c3ac7e92c09cce1e6eafe3cd888df3d0e1b814a3ac6b1c7f9bbeda7ee317bec"
   license "MIT"
   head "https://github.com/alialjaffer/knfg.git", branch: "main"
 
