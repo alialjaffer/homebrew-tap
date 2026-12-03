@@ -1,16 +1,16 @@
 class Knfg < Formula
   desc "Manage kubeconfigs as named stores and switch between them"
   homepage "https://github.com/alialjaffer/knfg"
-  url "https://github.com/alialjaffer/knfg/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "89fd1c8173c3401388402b8ffa19810abbceb289c70026a851165a077ff8e48d"
+  url "https://github.com/alialjaffer/knfg/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "416fdbea7a6e02b152d56dd570e26246204f33c2ccb2fc374d714a0fbac0eccb"
   license "MIT"
   head "https://github.com/alialjaffer/knfg.git", branch: "main"
 
   depends_on "go" => :build
 
   def install
-    ldflags = %W[-X main.version=#{version}]
-    system "go", "build", *std_go_args(ldflags:), "."
+    ldflags = %W[-X github.com/alialjaffer/knfg/internal/knfg.version=#{version}]
+    system "go", "build", *std_go_args(ldflags:), "./cmd/knfg"
     bash_completion.install "completions/knfg.bash" => "knfg"
     zsh_completion.install "completions/_knfg"
   end
