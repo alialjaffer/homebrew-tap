@@ -1,8 +1,8 @@
 class S2t < Formula
   desc "Decode Kubernetes Secrets into readable key/value pairs"
   homepage "https://github.com/alialjaffer/s2t"
-  url "https://github.com/aliAljaffer/s2t/archive/refs/tags/v0.2.4.tar.gz"
-  sha256 "f1e0c15119daa5652ce9bdaedca63bd7167060f3f4aa4a2999c9e27213cfabbf"
+  url "https://github.com/alialjaffer/s2t/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "b3f7d3eb00b1d28eeb981fc60482cd8298ee3c53a981511f79c5d961cf902184"
   license "MIT"
   head "https://github.com/alialjaffer/s2t.git", branch: "main"
 
