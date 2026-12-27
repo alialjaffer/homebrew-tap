@@ -5,7 +5,7 @@ class Tvbar < Formula
   sha256 "84ebe92b1f2c61409d0a92b80f8ba6ba655ab647254ed8596f62607ccdef1b8a"
   head "https://github.com/alialjaffer/tvBar.git", branch: "main"
 
-  depends_on macos: :sonoma
+  depends_on macos: :tahoe
 
   def install
     # SwiftPM cannot start its own sandbox inside the Homebrew sandbox
