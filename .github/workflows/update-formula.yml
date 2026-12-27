@@ -61,10 +61,7 @@ jobs:
           file="Formula/$FORMULA.rb"
           url="https://github.com/${GITHUB_REPOSITORY_OWNER,,}/${GITHUB_REPOSITORY#*/}/archive/refs/tags/$TAG.tar.gz"
           curl -fsSL --retry 3 -o "$RUNNER_TEMP/source.tar.gz" "$url"
-          sha="$(sha256sum "$RUNNER_TEMP/source.tar.gz" | cut -d' ' -f1)"
-          sed -i -e "s|^  url .*|  url \"$url\"|" -e "s|^  sha256 .*|  sha256 \"$sha\"|" "$file"
-          grep -qF "url \"$url\"" "$file"
-          grep -qF "sha256 \"$sha\"" "$file"
+          python3 scripts/update_formula.py "$file" "$url" "$RUNNER_TEMP/source.tar.gz"
           if git diff --quiet; then
             echo "$file is already at $TAG"
             exit 0
