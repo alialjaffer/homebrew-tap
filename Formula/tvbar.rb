@@ -1,8 +1,8 @@
 class Tvbar < Formula
   desc "Menu bar remote with keyboard and mouse control for LG webOS TVs"
   homepage "https://github.com/alialjaffer/tvBar"
-  url "https://github.com/alialjaffer/tvBar/archive/refs/tags/v0.4.2.tar.gz"
-  sha256 "4535b109fdb2e6d05fa2b129b458d0975b8cf089b74e73e368b7c76eb7c47553"
+  url "https://github.com/alialjaffer/tvBar/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "84ebe92b1f2c61409d0a92b80f8ba6ba655ab647254ed8596f62607ccdef1b8a"
   head "https://github.com/alialjaffer/tvBar.git", branch: "main"
 
   depends_on macos: :sonoma
